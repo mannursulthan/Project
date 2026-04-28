@@ -1,0 +1,14 @@
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\repository\ParkingSlotRepository.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\model\ParkingSession.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\config\WebSocketConfig.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\service\ParkingService.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\SmartParkingApplication.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\controller\DetectRequest.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\client\MLModelClient.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\dto\ParkingStatus.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\dto\AnalysisResponse.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\config\CorsConfig.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\model\ParkingSlot.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\config\WebClientConfig.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\repository\ParkingSessionRepository.java
+C:\Users\mannu\Desktop\fullstack\smart_parking_total_backend\backend-springboot\src\main\java\com\smartparking\controller\ParkingController.java

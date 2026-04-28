@@ -1,0 +1,16 @@
+com\smartparking\repository\ParkingSlotRepository.class
+com\smartparking\config\CorsConfig.class
+com\smartparking\model\ParkingSlot.class
+com\smartparking\client\MLModelClient.class
+com\smartparking\config\CorsConfig$1.class
+com\smartparking\controller\DetectRequest.class
+com\smartparking\repository\ParkingSessionRepository.class
+com\smartparking\SmartParkingApplication.class
+com\smartparking\config\WebSocketConfig.class
+com\smartparking\controller\ParkingController.class
+com\smartparking\service\ParkingService.class
+com\smartparking\dto\ParkingStatus.class
+com\smartparking\client\MLModelClient$1.class
+com\smartparking\dto\AnalysisResponse.class
+com\smartparking\config\WebClientConfig.class
+com\smartparking\model\ParkingSession.class
